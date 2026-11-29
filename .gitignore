@@ -7,4 +7,5 @@ __pycache__/
 # 로컬 작업용 파일 및 원본/캡처 폴더
 raw/
 screenshots_before/
+video/
 *.code-workspace
