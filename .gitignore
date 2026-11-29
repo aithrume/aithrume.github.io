@@ -8,4 +8,5 @@ __pycache__/
 raw/
 screenshots_before/
 video/
+intro_video/
 *.code-workspace
